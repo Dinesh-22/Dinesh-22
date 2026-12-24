@@ -28,4 +28,4 @@ A Python app that answers engineering questions from a sample company's Markdown
 | **TanStack Router** | [Preserve route matches during search navigation](https://github.com/TanStack/router/pull/9192) · [Test type inference in lazy route helpers](https://github.com/TanStack/router/pull/9152) | Open |
 | **MapLibre GL JS** | [Proposed keeping URL-loaded GeoJSON in the worker](https://github.com/maplibre/maplibre-gl-js/pull/9357) | Closed without merge |
 
-[All public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADinesh-22&type=pullrequests) · [GitHub contribution history](https://github.com/Dinesh-22#contribution-graph) · [All repositories](https://github.com/Dinesh-22?tab=repositories)
+[All public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADinesh-22&type=pullrequests) · [GitHub contribution history](https://github.com/Dinesh-22#js-contribution-activity-description) · [All repositories](https://github.com/Dinesh-22?tab=repositories)
