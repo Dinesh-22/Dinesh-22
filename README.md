@@ -26,6 +26,5 @@ A Python app that answers engineering questions from a sample company's Markdown
 | **MQTT.js** | [Fixed offline shutdown so pending publishes settle](https://github.com/mqttjs/MQTT.js/pull/2146) | Merged |
 | **Node.js** | [Cap memory used by assertion diffs](https://github.com/nodejs/node/pull/68252) · [Support deferred request bodies in QUIC streams](https://github.com/nodejs/node/pull/68102) | Open |
 | **TanStack Router** | [Preserve route matches during search navigation](https://github.com/TanStack/router/pull/9192) · [Test type inference in lazy route helpers](https://github.com/TanStack/router/pull/9152) | Open |
-| **MapLibre GL JS** | [Proposed keeping URL-loaded GeoJSON in the worker](https://github.com/maplibre/maplibre-gl-js/pull/9357) | Closed without merge |
 
 [All public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADinesh-22&type=pullrequests) · [GitHub contribution history](https://github.com/Dinesh-22#js-contribution-activity-description) · [All repositories](https://github.com/Dinesh-22?tab=repositories)
