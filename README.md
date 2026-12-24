@@ -1,6 +1,6 @@
 # Hi, I'm Dinesh
 
-I build software for robotics and the web. I work with **ROS 2 and C++** on the robotics side, **TypeScript and Node.js** on the web side, and **Python** for developer tools. My recent work ranges from fixing MQTT client shutdown to making the streets of Chennai drivable in a browser.
+I'm a **software developer**. I build web applications and interactive browser experiences with **TypeScript and Node.js**, and developer tools with **Python**. I also work on **robotics**, using **ROS 2 and C++** with a focus on navigation.
 
 ## What I've built
 
