@@ -1,6 +1,6 @@
 # Hi, I'm Dinesh
 
-I'm a **software developer**. I build web applications and interactive browser experiences with **TypeScript and Node.js**, and developer tools with **Python**. I also work on **robotics**, using **ROS 2 and C++** with a focus on navigation.
+I'm a **software developer**. I build web applications and interactive browser experiences with **React, Next.js, TypeScript, and Node.js**. I use **Python** for developer tools. I also work on **robotics**, using **ROS 2 and C++** with a focus on navigation.
 
 ## What I've built
 
